@@ -1,0 +1,13 @@
+# Tested with Python 3.13 on Linux (CPU only). Python 3.9+ should work.
+numpy>=1.24
+pymupdf>=1.24          # PDF text extraction
+python-docx>=1.1       # DOCX text extraction
+torch>=2.1             # CPU build is enough
+transformers>=4.40     # Whisper ASR + distilgpt2 for the AI heuristic
+sentence-transformers>=2.7   # all-MiniLM-L6-v2 embeddings
+faiss-cpu>=1.8         # vector index
+reportlab>=4.0         # only needed by generate_sample_data.py
+
+# System tools (not pip):
+#   ffmpeg / ffprobe   - required, decodes MP4 audio
+#   espeak-ng          - only to regenerate the sample videos
