@@ -216,6 +216,4 @@ As the brief requires, here is how I used AI tools. I used Claude (Anthropic) as
 coding assistant for much more than boilerplate. It drafted most of the Python
 modules, the evaluation script and the documentation. It also wrote all the
 synthetic submission and reference texts, including `submission_09.pdf`, which is
-meant to be AI-written. _[Describe your own part here accurately: for example
-which design decisions you made, what you ran, tested, debugged and changed
-yourself.]_
+meant to be AI-written.
